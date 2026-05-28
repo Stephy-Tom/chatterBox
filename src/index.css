@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111b21;
+}
+
+/* Center container */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Box */
+.auth-box {
+  background: #202c33;
+  padding: 30px;
+  border-radius: 10px;
+  width: 320px;
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  color: #25d366;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.form input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  background: #2a3942;
+  color: white;
+}
+
+.form button {
+  width: 100%;
+  padding: 10px;
+  background: #25d366;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #1ebe5d;
+}
+
+.form p {
+  color: #ccc;
+  margin-top: 10px;
+}
+
+.form a {
+  color: #25d366;
+  text-decoration: none;
+}

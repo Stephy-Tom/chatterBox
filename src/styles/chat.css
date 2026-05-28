@@ -1,0 +1,32 @@
+.chat-footer {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: #202c33;
+  position: relative;
+}
+
+.chat-footer input {
+  flex: 1;
+  padding: 10px;
+  margin: 0 10px;
+  border-radius: 20px;
+  border: none;
+  background: #2a3942;
+  color: white;
+}
+
+.chat-footer button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+}
+
+.emoji-picker {
+  position: absolute;
+  bottom: 60px;
+  left: 10px;
+  z-index: 100;
+}
